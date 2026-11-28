@@ -1,0 +1,14 @@
+{
+  "name": "devdigest-review-skills",
+  "description": "Code review skills from the DevDigest course homework, packaged for Claude Code.",
+  "owner": {
+    "name": "DevDigest homework"
+  },
+  "plugins": [
+    {
+      "name": "api-contract-review",
+      "source": "./plugins/api-contract-review",
+      "description": "API contract review skills: breaking-change, response-schema, semver-discipline, deprecation-policy."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "api-contract-review",
+  "version": "1.0.0",
+  "description": "Review a pull request for API contract problems: breaking changes, response schema changes, semver discipline and deprecation policy.",
+  "author": { "name": "DevDigest homework" },
+  "license": "MIT",
+  "keywords": ["code-review", "api", "breaking-change", "semver", "deprecation"]
+}
